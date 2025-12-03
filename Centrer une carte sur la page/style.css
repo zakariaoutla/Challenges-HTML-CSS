@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.form {
+    padding: 20px;
+    width: 30%;
+    background-color: rgba(234, 91, 91, 0.765);
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+    border-left: 6px solid rgba(178, 0, 0, 0.765)
+}
+
+.titre {
+    text-align: center;
+    color: white;
+}
+
+.paragraph {
+    margin-top: 10px;
+    color: white;
+    line-height: 25px;
+}
+
+.btn {
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+}
+
+.btn a {
+    font-size: 16px;
+    color: rgba(178, 0, 0, 0.765);
+    font-weight: bold;
+    text-decoration: none;
+
+}

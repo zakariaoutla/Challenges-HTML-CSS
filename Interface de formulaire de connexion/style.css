@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F8F9FA;
+}
+
+.from {
+    width: 40%;
+    border-radius: 10px;
+    border: 3px solid #FF8E00;
+    padding: 60px;
+    box-shadow: #FF8E00;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    background-color: white;
+}
+
+.inp {
+    margin-top: 30px;
+    width: 100%;
+
+}
+
+.inp input {
+    width: 100%;
+    height: 45px;
+    margin-top: 7px;
+    border-radius: 7px;
+    border: 1px solid #8a8988;
+    padding-left: 15px;
+}
+
+.forg {
+    margin-top: 20px;
+}
+
+.forg a {
+    text-decoration: none;
+}
+
+.btn{
+  margin-top: 30px;
+}
+
+.btn button{
+    width: 100%;
+    padding: 20px;
+    background-color: #FF8E00;
+    border: none;
+    border-radius: 10px;
+}
+
+.btn button a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    font-weight: 800;
+}
